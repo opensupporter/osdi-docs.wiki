@@ -121,3 +121,13 @@ Response
   }
 }
 ````
+
+Relevant interesting implementation code (let me know if you don’t yet have access to this repo)
+ 
+1)      Taggings controller
+
+a.      https://github.com/wufm/osdi-prototype/blob/dev_0414/app/controllers/api/v1/taggings_controller.rb#L18-L51
+
+2)      Parsing of _links into objects/resources. (lets see just how easy/painful this is)
+
+a.      https://github.com/wufm/osdi-prototype/blob/dev_0414/app/services/o_util.rb#L8-L43
