@@ -1,4 +1,4 @@
-Here are some of the implementations of the OSDI API:
+Here are current and future implementations of the OSDI API:
 
 **NGP VAN**
 
@@ -11,3 +11,21 @@ Documentation at http://developers.everyaction.com/osdi
 
 **The Action Network**
 The OSDI person signup helper has been implemented, allowing you to add people to your list directly - see https://actionnetwork.org/docs#versions
+
+**Mobile Commons**
+
+The Mobile Commons platform will support a 2-way data integration to any CRM system that adheres to the OSDI specification in the Summer 2015 time frame.” —  Benjamin Stein, Director of Software Development, Upland Mobile Commons
+
+**Organizer**
+
+“We are excited to announce that Organizer’s mobile application will support the OSDI standard in the Fall 2015 time frame” — Daniel Zauber, Product Director, Organizer
+
+**Amicus** 
+
+“Amicus will proudly support 2-way API-based data integration with any CRM that’s OSDI compliant by end of year 2015.” — Seth Bannon, Founder and CEO, Amicus
+
+**ShareProgress**
+
+“ShareProgress intends to adhere to the OSDI specification and will be updating our API accordingly in the coming year.” — Jim Pugh, CEO, ShareProgress 
+
+
