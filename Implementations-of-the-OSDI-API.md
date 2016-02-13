@@ -1,4 +1,4 @@
-Here are current and future implementations of the OSDI API:
+Here are current and in-progress implementations of the OSDI API:
 
 **NGP VAN**
 
