@@ -1,0 +1,1 @@
+Hey this is the start of a wiki about possible coding projects that Google Summer of Code students could work on.
