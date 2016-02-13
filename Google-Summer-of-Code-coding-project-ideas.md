@@ -1,1 +1,1 @@
-Hey this is the start of a wiki about possible coding projects that Google Summer of Code students could work on.
+Hey this is the start of a wiki about possible OSDI-related coding projects that Google Summer of Code students could work on.
