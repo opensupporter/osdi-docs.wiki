@@ -10,11 +10,12 @@ Documentation at http://developers.everyaction.com/osdi
 
 
 **The Action Network**
+
 The OSDI person signup helper has been implemented, allowing you to add people to your list directly - see https://actionnetwork.org/docs#versions
 
 **Mobile Commons**
 
-The Mobile Commons platform will support a 2-way data integration to any CRM system that adheres to the OSDI specification in the Summer 2015 time frame.” —  Benjamin Stein, Director of Software Development, Upland Mobile Commons
+"The Mobile Commons platform will support a 2-way data integration to any CRM system that adheres to the OSDI specification in the Summer 2015 time frame.” —  Benjamin Stein, Director of Software Development, Upland Mobile Commons
 
 **Organizer**
 
@@ -27,5 +28,3 @@ The Mobile Commons platform will support a 2-way data integration to any CRM sys
 **ShareProgress**
 
 “ShareProgress intends to adhere to the OSDI specification and will be updating our API accordingly in the coming year.” — Jim Pugh, CEO, ShareProgress 
-
-
