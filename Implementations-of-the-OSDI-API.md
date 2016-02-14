@@ -9,9 +9,11 @@ Code for the service is available under the Apache license at https://github.com
 Documentation at http://developers.everyaction.com/osdi
 
 
-**The Action Network**
+**Action Network**
 
-The OSDI person signup helper has been implemented, allowing you to add people to your list directly - see https://actionnetwork.org/docs#versions
+Action Network offers a full OSDI version 1.1.0 implementation as its primary API, allowing read and write operations to all types of resources including people, various actions (petitions, forms, events, etc...), tags, helpers, and other essential OSDI functions. The Action Network API is suitable for data sync between systems, building additional functionality, and helping express actions in CMS systems or other methods of public display.
+
+Documentation is available here: https://actionnetwork.org/docs
 
 **Mobile Commons**
 
