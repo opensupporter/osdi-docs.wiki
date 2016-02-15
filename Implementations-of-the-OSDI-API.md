@@ -15,6 +15,10 @@ Action Network offers a full OSDI version 1.1.0 implementation as its primary AP
 
 Documentation is available here: https://actionnetwork.org/docs
 
+**CiviCRM*"
+
+There is an alpha version of a CiviCRM extension to implement the OSDI API, and work towards a beta version continues.
+
 **Mobile Commons**
 
 "The Mobile Commons platform will support a 2-way data integration to any CRM system that adheres to the OSDI specification in the Summer 2015 time frame.” —  Benjamin Stein, Director of Software Development, Upland Mobile Commons
