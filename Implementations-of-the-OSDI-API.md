@@ -15,7 +15,7 @@ Action Network offers a full OSDI version 1.1.0 implementation as its primary AP
 
 Documentation is available here: https://actionnetwork.org/docs
 
-**CiviCRM*"
+**CiviCRM**
 
 There is an alpha version of a CiviCRM extension to implement the OSDI API, and work towards a beta version continues.
 
