@@ -17,7 +17,7 @@ Documentation is available here: https://actionnetwork.org/docs
 
 **CiviCRM**
 
-There is an alpha version of a CiviCRM extension to implement the OSDI API, and work towards a beta version continues. See the blog post [here](https://civicrm.org/blogs/anudit-verma/implementing-the-open-supporter-data-interface-osdi-api-for-civicrm-gsoc)
+There is an alpha version of a CiviCRM extension to implement the OSDI API, and work towards a beta version continues. See the blog post [here].(https://civicrm.org/blogs/anudit-verma/implementing-the-open-supporter-data-interface-osdi-api-for-civicrm-gsoc)
 
 **Mobile Commons**
 
