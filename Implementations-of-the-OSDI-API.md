@@ -15,6 +15,11 @@ Action Network offers a full OSDI version 1.1.0 implementation as its primary AP
 
 Documentation is available here: https://actionnetwork.org/docs
 
+**Accurate Append**
+Accurate Append is a data verification and enhancement solution and has implemented the Person Signup Helper for use with OSDI-compliant CRMs and other database solutions. The API implementation also supports consumer [phone append}(http://www.accurateappend.com/phone-append), [email append](http://www.accurateappend.com/email-append/) and [email validation](http://www.accurateappend.com/email-verification).
+
+Documentation and free trial keys are available here: http://docs.accurateappend.com/docs/osdi-introduction
+
 **CiviCRM**
 
 There is an alpha version of a CiviCRM extension to implement the OSDI API, and work towards a beta version continues. See the blog post [here](https://civicrm.org/blogs/anudit-verma/implementing-the-open-supporter-data-interface-osdi-api-for-civicrm-gsoc).
