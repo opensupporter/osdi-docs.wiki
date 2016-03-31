@@ -11,7 +11,7 @@ Documentation at http://developers.everyaction.com/osdi
 
 **Action Network**
 
-Action Network offers a full OSDI version 1.1.0 implementation as its primary API, allowing read and write operations to all types of resources including people, various actions (petitions, forms, events, etc...), tags, helpers, and other essential OSDI functions. The Action Network API is suitable for data sync between systems, building additional functionality, and helping express actions in CMS systems or other methods of public display.
+Action Network offers a full OSDI version 1.1.1 implementation as its primary API, allowing read and write operations to all types of resources including people, various actions (petitions, forms, events, etc...), tags, helpers, oDdata queries, unauthenticated POST, triggers, and other essential OSDI functions. The Action Network API is suitable for data sync between systems, building additional functionality, and helping express actions in CMS systems or other methods of public display.
 
 Documentation is available here: https://actionnetwork.org/docs
 
