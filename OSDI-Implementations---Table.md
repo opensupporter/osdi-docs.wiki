@@ -1,6 +1,6 @@
 
 
-| Site | Status|
-| :------------- | :------------- |
-| Action Network  |  |
-| NGP VAN |   |
+| Site | Status|Notes
+| :------------- | :------------- |:------------- |
+| Action Network  |  |  |
+| NGP VAN |   |   |
