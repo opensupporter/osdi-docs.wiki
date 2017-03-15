@@ -1,6 +1,6 @@
 
 
-| Site | Status|Person Resource|Documentation Link| Notes
+| Site | Status|Person Resource?|Documentation Link| Notes
 | :------------- | :------------- |:------------- |:------------- |:------------- |
 | Action Network  |  |  | https://actionnetwork.org/docs | |
 | NGP VAN |   |   | http://developers.everyaction.com/osdi  | |
