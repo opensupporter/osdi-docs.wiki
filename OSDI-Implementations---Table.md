@@ -1,6 +1,6 @@
 
 
-| Site | Status|Person Resource|Link| Notes
+| Site | Status|Person Resource|Documentation Link| Notes
 | :------------- | :------------- |:------------- |:------------- |:------------- |
 | Action Network  |  |  |  | |
 | NGP VAN |   |   |   | |
