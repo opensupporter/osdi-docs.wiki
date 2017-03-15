@@ -4,7 +4,7 @@
 | :------------- | :------------- |:------------- |:------------- |:------------- |
 | Action Network  |  |  | https://actionnetwork.org/docs | |
 | NGP VAN |   |   | http://developers.everyaction.com/osdi  | |
-| Accurate Append |   |   |   | |
+| Accurate Append |   |   | http://docs.accurateappend.com/docs/osdi-introduction  | |
 | CiviCRM |   |   |   | |
 | Mobile Commons |   |   |   | |
 | Organizer|   |   |   ||
