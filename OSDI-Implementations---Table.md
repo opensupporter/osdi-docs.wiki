@@ -12,4 +12,5 @@
 | ShareProgress |   |   |   | |
 | CallHub |   |   |   | |
 | ActBlue |   |   |   | |
+| Hero |   |   |   | |
 
