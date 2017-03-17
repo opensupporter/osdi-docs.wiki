@@ -23,7 +23,7 @@ Documentation and free trial keys are available here: http://docs.accurateappend
 
 **CallHub**
 
-[CallHub](https://callhub.io) is a hosted voice and SMS service for all advocacy needs. You can setup phone banking with unlimited number of agents, setup patch through calls, perform text based surveys and send out voice broadcasts. CallHub integrates with Action Network, CiviCRM, Blue State Digital, NationBuilder and Salesforce.
+[CallHub](https://callhub.io) is a hosted voice and SMS service for all advocacy needs. You can setup phone banking with unlimited number of agents, setup patch through calls, perform text based surveys and send out voice broadcasts.
 
 CallHub integrates with the OSDI lists, Events/Attendance and Taggings. The first implementation of the API was with Action Network.
 
