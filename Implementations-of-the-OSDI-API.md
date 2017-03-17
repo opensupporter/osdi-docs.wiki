@@ -21,6 +21,12 @@ Accurate Append is a data verification and enhancement solution and has implemen
 
 Documentation and free trial keys are available here: http://docs.accurateappend.com/docs/osdi-introduction
 
+**CallHub**
+
+CallHub is a hosted voice and SMS service for all advocacy needs. You can setup phone banking with unlimited number of agents, setup patch through calls, perform text based surveys and send out voice broadcasts. CallHub integrates with Action Network, CiviCRM, Blue State Digital, NationBuilder and Salesforce.
+
+CallHub integrates with the OSDI lists, Events/Attendance and Taggings. The first implementation of the API was with Action Network.
+
 **CiviCRM**
 
 There is an alpha version of a CiviCRM extension to implement the OSDI API, and work towards a beta version continues. See the blog post [here](https://civicrm.org/blogs/anudit-verma/implementing-the-open-supporter-data-interface-osdi-api-for-civicrm-gsoc).
