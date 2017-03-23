@@ -21,6 +21,10 @@ Accurate Append is a data verification and enhancement solution and has implemen
 
 Documentation and free trial keys are available here: http://docs.accurateappend.com/docs/osdi-introduction
 
+**ActBlue**
+
+ActBlue offers integrations with OSDI systems via OSDI-compliant webhooks. This enables donations in ActBlue to be sent to OSDI systems to be stored. Contact ActBlue for more information and setup instructions.
+
 **CallHub**
 
 [CallHub](https://callhub.io) is a hosted voice and SMS service for all advocacy needs. You can setup phone banking with unlimited number of agents, setup patch through calls, perform text based surveys and send out voice broadcasts.
@@ -33,7 +37,9 @@ There is an alpha version of a CiviCRM extension to implement the OSDI API, and 
 
 **Mobile Commons**
 
-"The Mobile Commons platform will support a 2-way data integration to any CRM system that adheres to the OSDI specification in the Summer 2015 time frame.” —  Benjamin Stein, Director of Software Development, Upland Mobile Commons
+Mobile Commons offers a 2-way integration with OSDI systems. Users can sync SMS opt-ins, phone numbers, email addresses, and other basic information like names between OSDI systems and Mobile Commons automatically.
+
+To set up the integration, contact Mobile Commons.
 
 **Organizer**
 
