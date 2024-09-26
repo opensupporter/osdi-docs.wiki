@@ -46,9 +46,21 @@ Action Network wanted it for itself.  The common wisdom at the time was that OSD
 
 https://joshco-public.s3.amazonaws.com/d565_i.pdf
 
+When Action Network joined in 2013, it agreed to the following governance policy, stipulating that derivative works of the specification, and decisions would be made democratically, by majority vote.
+
+The policy was adopted in August 2013: 
+
+https://groups.google.com/g/osdi-dev/c/pxHKkOGPNlc/m/PWYWbJOgwj8J
+
+https://joshco-public.s3.amazonaws.com/D483.pdf
+
+When Action Network joined they were provided with the policy, which was reviewed with them via a telephone meeting.
+
+https://joshco-public.s3.amazonaws.com/D208_i.pdf
+
 If that had been accurate, Action Network could claim OSDI as its proprietary API and the application ecosystem.   However, instead of failing quickly, it became a success, functioning as a democracy until Defendant's racketeering destroyed it and misappraised its assets.  Motions and other committee business are saved on the committee Google Groups.
 
-Governance decisions made by motion happen ed in the Governance Committee:
+Governance decisions made by motion happened in the Governance Committee:
 
 https://groups.google.com/g/osdi-governance
 
@@ -76,9 +88,31 @@ https://joshco-public.s3.amazonaws.com/D1873_i.pdf
 
 In the end, Higher Ground Labs' portfolio ultimately used OSDI for their own proprietary benefit.  How that happened was trough racketeering using predicate acts of wire fraud, extortion, and copyright infringement.
 
-The extortion scheme involved trying to coerce me to abandon my copyrights by concealing the fact that I am gay, framing me as an example of sexual harassment and violence towards women.  This allowed Defendants to apply "the man's side doesn't matter" to a gay male's property rights, and disguise a robbery by extortion by portraying themselves as holding another man accountable.
+The extortion scheme began in summer 2016, trying to coerce me to abandon my copyrights by concealing the fact that I am gay, framing me as an example of sexual harassment and violence towards women.  This allowed Defendants to apply "the man's side doesn't matter" to a gay male's property rights, and disguise a robbery by extortion by portraying themselves as holding another man accountable.
 
 Their scheme used deception to inflict serious unjust harm to my economic viability and created a foreseeable risk if inciting violence against me.  This scheme can be used as a pretext for a third party to commit a hate crime against a gay male.
 
 Defendants' engaged in reckless endangerment in plain sight.
+
+## Abuse of Process
+
+I chose to endure the extortion, and in summer 2017, the window for Action Network to gain dominant control of the ecosystem was about to close.  Defendants conspired to provoke a false-flag lawsuit that they could misrepresent.  Action Network and others used that as a pretext to gain control of OSDI and try to coerce me to resign.  I insisted that Action Network keep its agreement to democracy as a governance structure.  If they wanted me out, they could make a motion and secure majority vote, which they had the power to do.  Instead they resorted to coercion.
+
+https://www.youtube.com/watch?v=iy9jQYpJ9rY
+
+
+## Other Fraud
+
+The participants in the racketeering conspiracy also engage in other, sophisticated fraud:
+
+[http://web.archive.org/web/20190403061528/https://www.huffpost.com/entry/misinformation-campaigns-alabama-special-election_n_5c338ec4e4b0ad0246437bbc](http://web.archive.org/web/20190403061528/https:/www.huffpost.com/entry/misinformation-campaigns-alabama-special-election_n_5c338ec4e4b0ad0246437bbc)
+
+https://archive.ph/gnPwq
+
+https://www.nytimes.com/2018/12/26/us/reid-hoffman-alabama-election-disinformation.html
+
+[http://web.archive.org/web/20190107235128/https://www.nytimes.com/2019/01/07/us/politics/alabama-senate-facebook-roy-moore.html](http://web.archive.org/web/20190107235128/https:/www.nytimes.com/2019/01/07/us/politics/alabama-senate-facebook-roy-moore.html)
+
+[http://web.archive.org/web/20181221011045/https://www.nytimes.com/2018/12/19/us/alabama-senate-roy-jones-russia.html](http://web.archive.org/web/20181221011045/https:/www.nytimes.com/2018/12/19/us/alabama-senate-roy-jones-russia.html)
+
 
