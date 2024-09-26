@@ -1,0 +1,84 @@
+GitHub Wire Fraud is a set of tactics that people use to misrepresent the apparent authorship, labor and activity when viewed through GitHub blame and insights.
+
+## Blame Game
+
+One tactic used is making commits that include more changes that don't constitute authorship than those that do.
+
+GitHub "blame" shows the last person to make a change to a line in a file.  That's different from authorship. A recent committer can add a period, change indentation, or copy/paste, which will change the "blame" attribution.
+
+When the OSDI specification is viewed in blame mode, the authorship appears to be that of Action Network's Director of Technology, Jason Rosenbaum, user "j-ro"
+
+https://github.com/opensupporter/osdi-docs/blame/gh-pages/README.md
+
+However, the underlying authorship for the essential IP in the specification is largely mine (joshco). Seeing the fraud in its entirety requires stepping through the commit history.
+
+However, to see the highlights, here is an early  version of the specification in 2013, which was sole authorship by me.
+
+https://groups.google.com/g/osdi-dev/c/GxbZciz7dk4
+
+Next, here is the version of the specification just before Action Network joined in November 2013.
+
+https://github.com/opensupporter/osdi-docs/tree/precan
+
+At this point, it should be clear that anyone who has been led to believe that Action Network is responsible for the authorship should realize that they have been misled.
+
+For those with the energy, here is an exhibit which lays out the evolution of the authorship for each section in the README, which is the core of the specification.
+
+https://joshco-public.s3.amazonaws.com/exhibit_2_osdi_published.pdf
+
+## Busywork Commits
+
+Another tactic used was busywork activity.  If you look at the insights page, it appears that Dan Ryan is a significant contributor to the work and its value.
+
+https://github.com/opensupporter/osdi-docs/graphs/contributors
+
+However, if his pull requests and commits are reviewed, there is little authorship.  For example this pull request was to add a Ruby Gemfile, which is a build file unrelated to authorship. Within the pull requests there are 11 commits which pad his activity level.
+
+https://github.com/opensupporter/osdi-docs/pull/324/commits
+
+## What's the point?
+
+You may now be asking yourself, what made the specification valuable enough to put in the effort to engage in this fraud?
+
+By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
+
+Action Network wanted it for itself.  The common wisdom at the time was that OSDI would fail quickly as previous efforts had.
+
+https://joshco-public.s3.amazonaws.com/d565_i.pdf
+
+If that had been accurate, Action Network could claim OSDI as its proprietary API and the application ecosystem.   However, instead of failing quickly, it became a success, functioning as a democracy until Defendant's racketeering destroyed it and misappraised its assets.  Motions and other committee business are saved on the committee Google Groups.
+
+Governance decisions made by motion happen ed in the Governance Committee:
+
+https://groups.google.com/g/osdi-governance
+
+A subset of governance was the executive committee of officers including Chair (myself) and VP of Outreach (Jason Rosenbuam)
+
+https://groups.google.com/g/osdi-exec/
+
+Technical work occurred in the tech committee:
+
+https://groups.google.com/g/osdi-dev
+
+
+
+In digital platform markets, which this market is, an app stores model (vs the WWW) results in concentration.  Like the mobile space, there will likely be a few dominant app stores and new app stores will be unlikely to gain a critical mass.
+
+In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
+
+https://joshco-public.s3.amazonaws.com/D672_i.pdf
+
+https://joshco-public.s3.amazonaws.com/D676_i.pdf
+
+https://joshco-public.s3.amazonaws.com/D1873_i.pdf
+
+## Racketeering and Extortion
+
+In the end, Higher Ground Labs' portfolio ultimately used OSDI for their own proprietary benefit.  How that happened was trough racketeering using predicate acts of wire fraud, extortion, and copyright infringement.
+
+The extortion scheme involved trying to coerce me to abandon my copyrights by concealing the fact that I am gay, framing me as an example of sexual harassment and violence towards women.  This allowed Defendants to apply "the man's side doesn't matter" to a gay male's property rights, and disguise a robbery by extortion by portraying themselves as holding another man accountable.
+
+Their scheme used deception to inflict serious unjust harm to my economic viability and created a foreseeable risk if inciting violence against me.  This scheme can be used as a pretext for a third party to commit a hate crime against a gay male.
+
+Defendants' engaged in reckless endangerment in plain sight.
+
