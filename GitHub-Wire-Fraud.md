@@ -76,6 +76,8 @@ https://groups.google.com/g/osdi-dev
 
 In digital platform markets, which this market is, an app stores model (vs the WWW) results in concentration.  Like the mobile space, there will likely be a few dominant app stores and new app stores will be unlikely to gain a critical mass.
 
+## Reid Hoffman Enters the Market
+
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
 
 https://joshco-public.s3.amazonaws.com/D672_i.pdf
