@@ -101,7 +101,7 @@ I chose to endure the extortion, and in summer 2017, the window for Action Netwo
 https://www.youtube.com/watch?v=iy9jQYpJ9rY
 
 
-## Other Fraud
+## Weaponized Disinformation Tactics
 
 The participants in the racketeering conspiracy also engage in other, sophisticated fraud:
 
