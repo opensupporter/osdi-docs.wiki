@@ -12,7 +12,7 @@ https://github.com/opensupporter/osdi-docs/blame/gh-pages/README.md
 
 However, the underlying authorship for the essential IP in the specification is largely mine (joshco). Seeing the fraud in its entirety requires stepping through the commit history.
 
-However, to see the highlights, here is an early  version of the specification in 2013, which was sole authorship by me.
+However, to see the highlights, here is an early version of the specification, which was sole authorship by me, emailed to the committee in 2013.
 
 https://groups.google.com/g/osdi-dev/c/GxbZciz7dk4
 
