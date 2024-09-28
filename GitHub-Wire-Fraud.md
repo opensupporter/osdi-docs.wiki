@@ -80,9 +80,9 @@ In digital platform markets, which this market is, an app stores model (vs the W
 
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
 
-https://joshco-public.s3.amazonaws.com/D672_i.pdf
-
 https://joshco-public.s3.amazonaws.com/D676_i.pdf
+
+https://joshco-public.s3.amazonaws.com/D672_i.pdf
 
 https://joshco-public.s3.amazonaws.com/D1873_i.pdf
 
