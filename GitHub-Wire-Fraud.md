@@ -20,6 +20,10 @@ Next, here is the version of the specification just before Action Network joined
 
 https://github.com/opensupporter/osdi-docs/tree/precan
 
+It can be viewed in "blame" view, which shows my underlying authorship:
+
+https://github.com/opensupporter/osdi-docs/wiki/
+
 At this point, it should be clear that anyone who has been led to believe that Action Network is responsible for the authorship should realize that they have been misled.
 
 For those with the energy, here is an exhibit which lays out the evolution of the authorship for each section in the README, which is the core of the specification.
