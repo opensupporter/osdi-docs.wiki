@@ -121,4 +121,50 @@ https://www.nytimes.com/2018/12/26/us/reid-hoffman-alabama-election-disinformati
 
 [http://web.archive.org/web/20181221011045/https://www.nytimes.com/2018/12/19/us/alabama-senate-roy-jones-russia.html](http://web.archive.org/web/20181221011045/https:/www.nytimes.com/2018/12/19/us/alabama-senate-roy-jones-russia.html)
 
+## Where did it go?
+
+Misappropriating the essential IP in the specification allows the recipient to use the OSDI application ecosystem to get a head start on their proprietary ecosystems.  In order to do that, Defendants engaged in copyright infringement. Defendants engaged in racketeering conspiracies to gain control of OSDI, operate it, and invest the proceeds of their racketeering into their own enterprises. RICO laws are designed to prevent this type of criminal behavior. The two main enterprises places this IP ended up was the portfolio companies of venture capitalist Higher Ground Labs and Action Squared, a joint effort between Action Network and AFL-CIO.  
+
+### Action Squared
+
+
+Action Network's use of the OSDI IP can be found at:
+* [https://web.archive.org/web/20201216013651/https://actionnetwork.org/docs/v2/](https://web.archive.org/web/20201216013651/https://actionnetwork.org/docs/v2/)
+* [https://web.archive.org/web/20201216022013/https://actionnetwork.org/docs/v2/person_signup_helper](https://web.archive.org/web/20201216022013/https://actionnetwork.org/docs/v2/person_signup_helper)
+
+
+In Summer 2022, ActionBuilder released their API, which is published at:
+
+[https://web.archive.org/web/20220914003524/https://www.actionbuilder.org/docs/v1/person_signup_helper.html](https://web.archive.org/web/20220914003524/https://www.actionbuilder.org/docs/v1/person_signup_helper.html)
+
+[https://web.archive.org/web/20220914003447/https://www.actionbuilder.org/docs/v1/index.html](https://web.archive.org/web/20220914003447/https://www.actionbuilder.org/docs/v1/index.html)
+
+
+
+### Higher Ground Labs portfolio company Civitech
+
+Civitech's infringement is the most harmful to the fairness of primary elections, so I've focused on that.  Civitech's API definition copies parts of the OSDI specification.  Reviewing their documentation shows copying of OSDI Person.  Though it is obfuscated, their API spec is OSDI person signup helper.
+
+Since filing my complaint, Bluelink has deleted their API specification, which is destorying evidence to prevent discovery.  However, in 2023, I archived the page on the Internet Archive.  It's URL is 
+
+https://web.archive.org/web/20230528101658/https://bluelinkdata.github.io/docs/BluelinkApiGuide
+
+The Internet Archive doesn't preserve the rendering of Markup, so it is text based.  I took screenshots (prior to their deletion) and paired it with the parts of the OSDI spec they copied.
+
+#### OSDI Person
+
+<img width="960" alt="bl_person_compare" src="https://github.com/user-attachments/assets/b67343ba-bc8b-4720-aee4-49e35f1d41d2">
+
+#### OSDI Phone Numbers
+
+<img width="960" alt="bl_phone_numbers" src="https://github.com/user-attachments/assets/7be069bc-c704-4ef5-bb25-6274d76051ae">
+
+#### OSDI Addresses
+
+<img width="960" alt="bl_postal_addresses" src="https://github.com/user-attachments/assets/4079e670-46c6-4e5a-a8c5-9f414d485893">
+
+
+
+
+
 
