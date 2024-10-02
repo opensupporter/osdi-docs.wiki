@@ -1,5 +1,14 @@
 GitHub Wire Fraud is a set of tactics that people use to misrepresent the apparent authorship, labor and activity when viewed through GitHub blame and insights.
 
+The intellectual property in OSDI specification is at the core of my complaint in federal court against Action Squared, Action Network, AFL-CIO, DNC, MoveOn.org, Civitech and Nathan Woodhull.  The claims are copyright infringement, racketeering and violation of section 1 of the Sherman Antitrust Act.
+
+The complaint can be found at this URL.  
+
+https://storage.courtlistener.com/recap/gov.uscourts.nysd.611005/gov.uscourts.nysd.611005.29.0.pdf
+
+The most important part is the unfair competition section, because Defendants' unlawful conduct in a market that constitutes essential resources for candidates running for election makes primary elections less fair, since Defendants used the proceeds of their racketeering to create gatekeeper powers.
+
+
 ## Git Blame Game
 
 One tactic used is making commits that include more changes that don't constitute authorship than those that do.
