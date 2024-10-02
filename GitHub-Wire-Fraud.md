@@ -1,10 +1,12 @@
 GitHub Wire Fraud is a set of tactics that people use to misrepresent the apparent authorship, labor and activity when viewed through GitHub blame and insights.
 
-## Blame Game
+## Git Blame Game
 
 One tactic used is making commits that include more changes that don't constitute authorship than those that do.
 
 GitHub "blame" shows the last person to make a change to a line in a file.  That's different from authorship. A recent committer can add a period, change indentation, or copy/paste, which will change the "blame" attribution.
+
+### OSDI Core
 
 When the OSDI specification is viewed in blame mode, the authorship appears to be that of Action Network's Director of Technology, Jason Rosenbaum, user "j-ro"
 
@@ -29,6 +31,22 @@ At this point, it should be clear that anyone who has been led to believe that A
 For those with the energy, here is an exhibit which lays out the evolution of the authorship for each section in the README, which is the core of the specification.
 
 https://joshco-public.s3.amazonaws.com/exhibit_2_osdi_published.pdf
+
+### OSDI Person Signup Helper
+
+OSDI Person Signup Helper is the most commonly used part of the OSDI specification.  OSDI uses Helpers to optimize common scenarios that would normally require multiple REST based operations.  From the spec:
+
+> OSDI also allows a client to perform a number of operations at once that in a traditionally RESTful API would take multiple requests through the use of helpers. For example, helpers can be used to create a new Person resource and register that this new person also signed a petition at the same time, something that with REST would require two operations (first creating the person, then associating them with the petition).
+
+The original authorship of Person Signup Helper is mine, beginning  Apr 30, 2014. in the following two commits. The first is the original authorship, the second is a change to the hierarchical structure of the message.
+
+https://github.com/opensupporter/osdi-docs/commit/e4f894def976ee35851d8bf70360ec5b9c0eee21
+
+https://github.com/opensupporter/osdi-docs/commit/a1e290416326f5a9f604fbe4152c936359705b88
+
+On Dec 29, 2014, Jason Rosenbaum (j-ro), copied and pasted the authorship, tweaked it, and placed it in a new file. In his commit message he states: "person signup helper first draft", which is an act of wire fraud.
+
+https://github.com/opensupporter/osdi-docs/commit/8a50587649f12f37fcc25a76ccfc0ad2656b517a
 
 ## Busywork Commits
 
@@ -139,17 +157,17 @@ In Summer 2022, ActionBuilder released their API, which is published at:
 
 [https://web.archive.org/web/20220914003447/https://www.actionbuilder.org/docs/v1/index.html](https://web.archive.org/web/20220914003447/https://www.actionbuilder.org/docs/v1/index.html)
 
-
-
 ### Higher Ground Labs portfolio company Civitech
 
-Civitech's infringement is the most harmful to the fairness of primary elections, so I've focused on that.  Civitech's API definition copies parts of the OSDI specification.  Reviewing their documentation shows copying of OSDI Person.  Though it is obfuscated, their API spec is OSDI person signup helper.
+Civitech's infringement is the most harmful to the fairness of primary elections, so I've focused on that.  Civitech's API definition copies parts of the OSDI specification.  Defendants also used a shell game to essential launder the IP.  The original product was called LightRail, funded by VC Acronym, renamed Shadow, divested and renamed Bluelink, then acquired by Civitech.
+
+Reviewing their documentation shows copying of OSDI Person.  Though it is obfuscated, their API spec is OSDI person signup helper.
 
 Since filing my complaint, Bluelink has deleted their API specification, which is destorying evidence to prevent discovery.  However, in 2023, I archived the page on the Internet Archive.  It's URL is 
 
 https://web.archive.org/web/20230528101658/https://bluelinkdata.github.io/docs/BluelinkApiGuide
 
-The Internet Archive doesn't preserve the rendering of Markup, so it is text based.  I took screenshots (prior to their deletion) and paired it with the parts of the OSDI spec they copied.
+The Internet Archive doesn't preserve the rendering of Markup, so it is text based.  I took screenshots (prior to their deletion) and paired it with the parts of the OSDI spec they copied.  Bluelink's API copies parts of OSDI and includes small, incompatible changes.  This facilitates exploitative behavior.  With little extra coding, Bluelink can be compatible with OSDI implementations, allowing it to get a head start.  By adding proprietary, incompatible changes, developers who write code according to Bluelink's documentation will be incompatible with OSDI and locked in to Bluelink's proprietary API (which is really obfuscated OSDI).  Developers will not know that they are using OSDI.
 
 #### OSDI Person
 
