@@ -71,13 +71,13 @@ https://github.com/opensupporter/osdi-docs/pull/324/commits
 
 You may now be asking yourself, what made the specification valuable enough to put in the effort to engage in this fraud?
 
-By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
-
-Action Network wanted it for itself.  The common wisdom at the time was that OSDI would fail quickly as previous efforts had.  In early 2012, I started evangelizing the idea of an SDO project to define a standard API for all to use.  One conversation was with Matt Debergalis, ActBlue founder:
+In early 2012, I started evangelizing the idea of an SDO project to define a standard API for all to use.   The common wisdom at the time was that OSDI would fail quickly as previous efforts had. One conversation was with Matt Debergalis, ActBlue founder:
 
 https://joshco-public.s3.amazonaws.com/d565_i.pdf
 
-When Action Network joined in 2013, it agreed to the following governance policy, stipulating that derivative works of the specification, and decisions would be made democratically, by majority vote.
+I created the project, recruited and led the team, chaired the meetings until Defendants' racketeering conspiracy to gain control of it succeeded in mid 2018. Throughout the entire length of the project, I contributed the bulk of the labor and authorship.  Defendants were fraudulently inducing my labor, which I was generously funding from my savings.
+
+Its initial governance policy was adopted in August 2013, which stipulated that derivative works of the specification, memberships, leadership positions and other decisions were made democratically, by majority vote.
 
 The policy was adopted in August 2013: 
 
@@ -85,14 +85,11 @@ https://groups.google.com/g/osdi-dev/c/pxHKkOGPNlc/m/PWYWbJOgwj8J
 
 https://joshco-public.s3.amazonaws.com/D483.pdf
 
+The project functioned as a democracy through 2019.  
+
 ![image](https://github.com/user-attachments/assets/b8ab8c25-c031-4597-8f97-71b1a864cf14)
 
-
-When Action Network joined they were provided with the policy, which was reviewed with them via a telephone meeting.
-
-https://joshco-public.s3.amazonaws.com/D208_i.pdf
-
-If that had been accurate, Action Network could claim OSDI as its proprietary API and the application ecosystem.   However, instead of failing quickly, it became a success, functioning as a democracy until Defendant's racketeering destroyed it and misappraised its assets.  Motions and other committee business are saved on the committee Google Groups.
+Motions and other committee business are saved on the committee Google Groups.
 
 Governance decisions made by motion happened in the Governance Committee:
 
@@ -107,6 +104,11 @@ Technical work occurred in the tech committee:
 https://groups.google.com/g/osdi-dev
 
 
+When Action Network joined in 2013, it agreed to the governance policy, which was provided via email reviewed with via a telephone meeting.
+
+https://joshco-public.s3.amazonaws.com/D208_i.pdf
+
+By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
 
 In digital platform markets, which this market is, an app stores model (vs the WWW) results in concentration.  Like the mobile space, there will likely be a few dominant app stores and new app stores will be unlikely to gain a critical mass.
 
