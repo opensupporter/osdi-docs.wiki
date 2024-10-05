@@ -73,7 +73,7 @@ You may now be asking yourself, what made the specification valuable enough to p
 
 By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
 
-Action Network wanted it for itself.  The common wisdom at the time was that OSDI would fail quickly as previous efforts had.
+Action Network wanted it for itself.  The common wisdom at the time was that OSDI would fail quickly as previous efforts had.  In early 2012, I started evangelizing the idea of an SDO project to define a standard API for all to use.  One conversation was with Matt Debergalis, ActBlue founder:
 
 https://joshco-public.s3.amazonaws.com/d565_i.pdf
 
@@ -84,6 +84,9 @@ The policy was adopted in August 2013:
 https://groups.google.com/g/osdi-dev/c/pxHKkOGPNlc/m/PWYWbJOgwj8J
 
 https://joshco-public.s3.amazonaws.com/D483.pdf
+
+![image](https://github.com/user-attachments/assets/b8ab8c25-c031-4597-8f97-71b1a864cf14)
+
 
 When Action Network joined they were provided with the policy, which was reviewed with them via a telephone meeting.
 
