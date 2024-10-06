@@ -6,7 +6,7 @@ The complaint can be found at this URL.
 
 https://storage.courtlistener.com/recap/gov.uscourts.nysd.611005/gov.uscourts.nysd.611005.29.0.pdf
 
-The most important part is the unfair competition section, because Defendants' unlawful conduct in a market that constitutes essential resources for candidates running for election makes primary elections less fair, since Defendants used the proceeds of their racketeering to create gatekeeper powers.
+The most important part is the unfair competition section, beginning on paragraph 425, page 52. because Defendants' unlawful conduct in a market that constitutes essential resources for candidates running for election makes primary elections less fair, since Defendants used the proceeds of their racketeering to create gatekeeper powers.
 
 
 ## Git Blame Game
