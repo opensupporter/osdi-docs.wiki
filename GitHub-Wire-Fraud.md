@@ -33,7 +33,17 @@ https://github.com/opensupporter/osdi-docs/tree/precan
 
 It can be viewed in "blame" view, which shows my underlying authorship:
 
-https://github.com/opensupporter/osdi-docs/wiki/
+https://github.com/opensupporter/osdi-docs/blame/precan/README.md
+
+An example commit that contains a significant amount of this fraud is a commit made by j-ro on Feb 17, 2015.
+
+Prior to that commit, the blame view of the readme shows:
+
+https://github.com/opensupporter/osdi-docs/blame/2ecd98eb02bd14d132e55568c8c7ef29d46bc161/README.md
+
+J-ro's commit reorganizes existing content and makes small tweaks.  The effect of this resets the blame attribution to j-ro
+
+https://github.com/opensupporter/osdi-docs/commit/4660ed9cb680c43727a42c0461386d968f662ac7
 
 At this point, it should be clear that anyone who has been led to believe that Action Network is responsible for the authorship should realize that they have been misled.
 
