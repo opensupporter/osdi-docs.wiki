@@ -41,7 +41,7 @@ Prior to that commit, the blame view of the readme shows:
 
 https://github.com/opensupporter/osdi-docs/blame/2ecd98eb02bd14d132e55568c8c7ef29d46bc161/README.md
 
-J-ro's commit reorganizes existing content and makes small tweaks.  The effect of this resets the blame attribution to j-ro
+J-ro's commit reorganizes existing content and makes small tweaks.  The effect of this resets the blame attribution to j-ro.  An easy example to see is how j-ro moved the contributors list from the top to the bottom of the file.
 
 https://github.com/opensupporter/osdi-docs/commit/4660ed9cb680c43727a42c0461386d968f662ac7
 
