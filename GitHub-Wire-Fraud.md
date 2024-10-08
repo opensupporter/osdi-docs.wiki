@@ -18,13 +18,15 @@ The complaint can be found at this URL.  https://storage.courtlistener.com/recap
 
 The most important part is the unfair competition section, beginning on paragraph 425, page 52. because Defendants' unlawful conduct in a market that constitutes essential resources for candidates running for election makes primary elections less fair, since Defendants used the proceeds of their racketeering to create gatekeeper powers.
 
-## Git Blame Game
+## Github Fraud Tactics
+
+### Git Blame Game
 
 One tactic used is making commits that include more changes that don't constitute authorship than those that do.
 
 GitHub "blame" shows the last person to make a change to a line in a file.  That's different from authorship. A recent committer can add a period, change indentation, or copy/paste, which will change the "blame" attribution.
 
-### OSDI Core
+#### OSDI Core
 
 When the OSDI specification is viewed in blame mode, the authorship appears to be that of Action Network's Director of Technology, Jason Rosenbaum, user "j-ro"
 
@@ -66,7 +68,7 @@ For those with the energy, here is an exhibit which lays out the evolution of th
 
 https://joshco-public.s3.amazonaws.com/exhibit_2_osdi_published.pdf
 
-### OSDI Person Signup Helper
+#### OSDI Person Signup Helper
 
 OSDI Person Signup Helper is the most commonly used part of the OSDI specification.  OSDI uses Helpers to optimize common scenarios that would normally require multiple REST based operations.  From the spec:
 
@@ -82,7 +84,7 @@ On Dec 29, 2014, Jason Rosenbaum (j-ro), copied and pasted the authorship, tweak
 
 https://github.com/opensupporter/osdi-docs/commit/8a50587649f12f37fcc25a76ccfc0ad2656b517a
 
-## Busywork Commits
+### Busywork Commits
 
 Another tactic used was busywork activity.  If you look at the insights page, it appears that Dan Ryan is a significant contributor to the work and its value.
 
