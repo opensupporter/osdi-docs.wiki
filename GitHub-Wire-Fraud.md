@@ -129,7 +129,7 @@ A calendar of committee meetings is below:
 
 ![image](https://github.com/user-attachments/assets/e8afb59e-6746-45b0-bcd7-73614badd662)
 
-### Racketeering Beings
+### Racketeering Begins
 
 When Action Network joined in November 2013, it agreed to the governance policy, which was provided via email reviewed with via a telephone meeting.
 
@@ -149,7 +149,7 @@ By 2017, the set of applications that were compliant with the OSDI specification
 
 In digital platform markets, which this market is, an app stores model (vs the WWW) results in concentration.  Like the mobile space, there will likely be a few dominant app stores and new app stores will be unlikely to gain a critical mass.
 
-## Reid Hoffman Enters the Market
+### Reid Hoffman Enters the Market
 
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
 
@@ -159,7 +159,7 @@ https://joshco-public.s3.amazonaws.com/D672_i.pdf
 
 https://joshco-public.s3.amazonaws.com/D1873_i.pdf
 
-## Racketeering and Extortion
+### Extortion
 
 In the end, Higher Ground Labs' portfolio ultimately used OSDI for their own proprietary benefit.  How that happened was trough racketeering using predicate acts of wire fraud, extortion, and copyright infringement.
 
@@ -169,14 +169,14 @@ Their scheme used deception to inflict serious unjust harm to my economic viabil
 
 Defendants' engaged in reckless endangerment in plain sight.
 
-## Abuse of Process
+### Abuse of Process
 
 I chose to endure the extortion, and in summer 2017, the window for Action Network to gain dominant control of the ecosystem was about to close.  Defendants conspired to provoke a false-flag lawsuit that they could misrepresent.  Action Network and others used that as a pretext to gain control of OSDI and try to coerce me to resign.  I insisted that Action Network keep its agreement to democracy as a governance structure.  If they wanted me out, they could make a motion and secure majority vote, which they had the power to do.  Instead they resorted to coercion.
 
 https://www.youtube.com/watch?v=iy9jQYpJ9rY
 
 
-## Weaponized Disinformation Tactics
+### Weaponized Disinformation Tactics
 
 The participants in the racketeering conspiracy also engage in other, sophisticated fraud:
 
@@ -190,7 +190,7 @@ https://www.nytimes.com/2018/12/26/us/reid-hoffman-alabama-election-disinformati
 
 [http://web.archive.org/web/20181221011045/https://www.nytimes.com/2018/12/19/us/alabama-senate-roy-jones-russia.html](http://web.archive.org/web/20181221011045/https:/www.nytimes.com/2018/12/19/us/alabama-senate-roy-jones-russia.html)
 
-## Where did it go?
+## Where did the proceeds of their racketeering go?
 
 Misappropriating the essential IP in the specification allows the recipient to use the OSDI application ecosystem to get a head start on their proprietary ecosystems.  In order to do that, Defendants engaged in copyright infringement. Defendants engaged in racketeering conspiracies to gain control of OSDI, operate it, and invest the proceeds of their racketeering into their own enterprises. RICO laws are designed to prevent this type of criminal behavior. The two main enterprises places this IP ended up was the portfolio companies of venture capitalist Higher Ground Labs and Action Squared, a joint effort between Action Network and AFL-CIO.  
 
