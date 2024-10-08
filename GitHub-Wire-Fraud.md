@@ -41,9 +41,15 @@ Prior to that commit, the blame view of the readme shows:
 
 https://github.com/opensupporter/osdi-docs/blame/2ecd98eb02bd14d132e55568c8c7ef29d46bc161/README.md
 
-J-ro's commit reorganizes existing content and makes small tweaks.  The effect of this resets the blame attribution to j-ro.  An easy example to see is how j-ro moved the contributors list from the top to the bottom of the file.
+J-ro's commit reorganizes existing content and makes small tweaks. 
 
-https://github.com/opensupporter/osdi-docs/commit/4660ed9cb680c43727a42c0461386d968f662ac7
+"introduction update" https://github.com/opensupporter/osdi-docs/commit/4660ed9cb680c43727a42c0461386d968f662ac7
+
+The effect of this resets the blame attribution to j-ro.  An easy example to see is how j-ro moved the contributors list from the top to the bottom of the file.
+
+These tactics are spread across many commits. Another "updating examples" makes changes to the JSON examples, but the blame for entire examples are set to j-ro.
+
+"updating examples" https://github.com/opensupporter/osdi-docs/commit/230b3a07bddf046bf79ed31a4eafc3530e0f14d4
 
 At this point, it should be clear that anyone who has been led to believe that Action Network is responsible for the authorship should realize that they have been misled.
 
