@@ -1,5 +1,7 @@
 GitHub Wire Fraud is a set of tactics that people use to misrepresent the apparent authorship, labor and activity when viewed through GitHub blame and insights.
 
+## Intro
+
 I created and led this project after the 2012 election, which functioned as an Standards Development Organization (SDO), based on common practices at other SDOs like IETF, DMTF, W3C, ISO, etc.  The project functioned as a democracy through 2019.  The bulk of the authorship and labor that created the specification and evangelized adoption (which created the largest REST based App ecosystem) were my contributions.   There are other contributors, but the overwhelming majority of work and authorship is mine.  However, due to the GitHub fraud tactics described below, the authorship appears to be the work of others.
 
 Action Network and AFL-CIO, and their joint development effort Action Squared, were passing the work off as their own, to use for their own proprietary API and ecosystem, which is contrary to the mission of interoperability standards.  From the beginning, along with Nathan Woodhull and subsequent co-conspirators, they engaged in racketeering conspiracies to gain control of the project, operate it, and invest the proceeds of their racketeering activity into their own enterprises.  Those enterprises include Action Squared as well as venture capitalist Higher Ground Labs' portfolio companies.
