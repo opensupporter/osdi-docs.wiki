@@ -2,9 +2,14 @@ GitHub Wire Fraud is a set of tactics that people use to misrepresent the appare
 
 ## Intro
 
-I created and led this project after the 2012 election, which functioned as an Standards Development Organization (SDO), based on common practices at other SDOs like IETF, DMTF, W3C, ISO, etc.  The project functioned as a democracy through 2019.  The bulk of the authorship and labor that created the specification and evangelized adoption (which created the largest REST based App ecosystem) were my contributions.   There are other contributors, but the overwhelming majority of work and authorship is mine.  However, due to the GitHub fraud tactics described below, the authorship appears to be the work of others.
+I created and led this project after the 2012 election, which functioned as an Standards Development Organization (SDO), based on common practices at other SDOs like IETF, DMTF, W3C, ISO, etc.  The project functioned as a democracy through 2019, with over 300 committee meetings taking place.
+
+![image](https://github.com/user-attachments/assets/0b615f1c-05e4-4eef-8269-80e75e6cde4a)
+
+The bulk of the authorship and labor that created the specification and evangelized adoption (which created the largest REST based App ecosystem) were my contributions.   There are other contributors, but the overwhelming majority of work and authorship is mine.  However, due to the GitHub fraud tactics described below, the authorship appears to be the work of others.
 
 Action Network and AFL-CIO, and their joint development effort Action Squared, were passing the work off as their own, to use for their own proprietary API and ecosystem, which is contrary to the mission of interoperability standards.  From the beginning, along with Nathan Woodhull and subsequent co-conspirators, they engaged in racketeering conspiracies to gain control of the project, operate it, and invest the proceeds of their racketeering activity into their own enterprises.  The predicate acts include wire fraud, extortion, copyright infringement.  The enterprises include Action Squared as well as venture capitalist Higher Ground Labs' portfolio companies.
+
 In simple terms, Defendants were were exploiting my labor, proficiency, and retirement savings for over 7 years.  I did the work, which helped everyone as much as myself.  Defendants misappropriated the value and profited from it, using it as a proprietary app store (Action Squared) and to secure venture capital.
 
 The intellectual property in OSDI specification is at the core of my complaint in federal court against Action Squared, Action Network, AFL-CIO, DNC, MoveOn.org, Civitech and Nathan Woodhull.  The claims include racketeering, copyright infringement, and violation of section 1 of the Sherman Antitrust Act.
@@ -105,24 +110,24 @@ https://groups.google.com/g/osdi-dev/c/pxHKkOGPNlc/m/PWYWbJOgwj8J
 
 https://joshco-public.s3.amazonaws.com/D483.pdf
 
-The project functioned as a democracy, with over 300 committee meetings occurring through 2019.
-
-![image](https://github.com/user-attachments/assets/b8ab8c25-c031-4597-8f97-71b1a864cf14)
 
 Motions and other committee business are saved on the committee Google Groups.
 
-Governance decisions made by motion happened in the Governance Committee:
+Governance decisions made by motion happened in the Governance Committee, these included approving memberships, electing leadership positions, and updates to the governance policy.  These are saved on the committee google group:
 
 https://groups.google.com/g/osdi-governance
 
-A subset of governance was the executive committee of officers including Chair (myself) and VP of Outreach (Jason Rosenbuam)
+A subset of governance was the executive committee of officers including Chair (myself) and VP of Outreach (Jason Rosenbaum).  Exec focused on execution of decisions made by governance, as well as preparing proposals for governance. The exec committee met fortnightly. That business is saves on the committee google group:
 
 https://groups.google.com/g/osdi-exec/
 
-Technical work occurred in the tech committee:
+Technical work on the specification occurred in the tech committee, which met weekly.  Derivative works of the specification, usually in the form of GitHub Pull Requests of the specification were decided by majority vote.  Meeting agendas, minutes and other discussions are saved on the google group:
 
 https://groups.google.com/g/osdi-dev
 
+A calendar of committee meetings is below: 
+
+![image](https://github.com/user-attachments/assets/e8afb59e-6746-45b0-bcd7-73614badd662)
 
 When Action Network joined in 2013, it agreed to the governance policy, which was provided via email reviewed with via a telephone meeting.
 
