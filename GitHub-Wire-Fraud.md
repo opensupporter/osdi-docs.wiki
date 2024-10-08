@@ -129,9 +129,21 @@ A calendar of committee meetings is below:
 
 ![image](https://github.com/user-attachments/assets/e8afb59e-6746-45b0-bcd7-73614badd662)
 
-When Action Network joined in 2013, it agreed to the governance policy, which was provided via email reviewed with via a telephone meeting.
+### Racketeering Beings
+
+When Action Network joined in November 2013, it agreed to the governance policy, which was provided via email reviewed with via a telephone meeting.
 
 https://joshco-public.s3.amazonaws.com/D208_i.pdf
+
+After joining, Action Network implemented the specification using source code I provided for their Rails application and copied parts of the specification into their product documentation. In summer 2014, Action Network and Woodhull attempted to undermine the project by antagonizing NGPVAN, causing them to step back from OSDI and launch their own proprietary API at their Innovation Platform Event (instead of implementing OSDI), which would make OSDI Action Network's API by default.  After NGPVAN's Innovation Platform Event, I chatted with Rosenbaum via SMS, where he stated Action Network's goal of being "one of two" widely used API's in the market. (which is the opposite of the mission of a standard)
+
+https://joshco-public.s3.amazonaws.com/D420_i.pdf
+
+Nathan Woodhull hoped to use OSDI to secure venture capital to build a "universal adapter", which would not be viable if OSDI succeeded.
+
+https://joshco-public.s3.amazonaws.com/D1991_i.pdf
+
+
 
 By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
 
