@@ -102,7 +102,7 @@ https://groups.google.com/g/osdi-dev/c/pxHKkOGPNlc/m/PWYWbJOgwj8J
 
 https://joshco-public.s3.amazonaws.com/D483.pdf
 
-The project functioned as a democracy through 2019.  
+The project functioned as a democracy, with over 300 committee meetings occurring through 2019.
 
 ![image](https://github.com/user-attachments/assets/b8ab8c25-c031-4597-8f97-71b1a864cf14)
 
