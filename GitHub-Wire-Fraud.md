@@ -162,7 +162,7 @@ In digital platform markets, which this market is, an app stores model (vs the W
 
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
 
-On August 15, 2017, I was introduced to Dimitri Melhorn, Political Director for Reid Hoffman by Brady Kriss/RagTag, who suggested I meet with Dimitri for an OSDI briefing, and to listen to Dimitri's funding ideas. On August 8/15/2017, I met with Dimitri, who offered to fund OSDI if I would agree to use OSDI as a proprietary walled garden.
+In August 2017, I was introduced to Dimitri Melhorn, Political Director for Reid Hoffman by Brady Kriss/RagTag, who suggested I meet with Dimitri for an OSDI briefing, and to listen to Dimitri's funding ideas. On August 8/15/2017, I met with Dimitri, who offered to fund OSDI if I would agree to use OSDI as a proprietary walled garden.
 
 https://joshco-public.s3.amazonaws.com/D672_i.pdf
 
