@@ -145,7 +145,13 @@ Nathan Woodhull hoped to use OSDI to secure venture capital to build a "universa
 
 https://joshco-public.s3.amazonaws.com/D1991_i.pdf
 
+I was able to reverse the damage and got the project back on track, with an implementation from the dominant player, NGPVAN.  Though Action Network promised not to try to undermine OSDI's democracy again, they continued their racketeering activity covertly.  The following diagram shows the racketeering schemes and predicate acts used by Defendants.
 
+![image](https://github.com/user-attachments/assets/20217848-00c2-4de0-a800-e77d01e0d369)
+
+
+
+### Tipping Point
 
 By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
 
@@ -155,9 +161,15 @@ In digital platform markets, which this market is, an app stores model (vs the W
 
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
 
-https://joshco-public.s3.amazonaws.com/D676_i.pdf
+On August 15, 2017, I was introduced to Dimitri Melhorn, Political Director for Reid Hoffman by Brady Kriss/RagTag, who suggested I meet with Dimitri for an OSDI briefing, and to listen to Dimitri's funding ideas. On August 8/15/2017, I met with Dimitri, who offered to fund OSDI if I would agree to use OSDI as a proprietary walled garden.
 
 https://joshco-public.s3.amazonaws.com/D672_i.pdf
+
+I refused because I wasn't using retirement savings to build anyone's proprietary API, and wasn't doing the work for money. However, others saw gaining control of OSDI as a way to secure funding from Reid Hoffman. An example was Brady Kriss/Ragtag below
+
+https://joshco-public.s3.amazonaws.com/D676_i.pdf
+
+Others in the space saw OSDI as the default API
 
 https://joshco-public.s3.amazonaws.com/D1873_i.pdf
 
@@ -212,7 +224,14 @@ In Summer 2022, ActionBuilder released their API, which is published at:
 
 ### Higher Ground Labs portfolio company Civitech
 
-Civitech's infringement is the most harmful to the fairness of primary elections, so I've focused on that.  Civitech's API definition copies parts of the OSDI specification.  Defendants also used a shell game to essential launder the IP.  The original product was called LightRail, funded by VC Acronym, renamed Shadow, divested and renamed Bluelink, then acquired by Civitech.
+Civitech's infringement is the most harmful to the fairness of primary elections, so I've focused on that.  Civitech's API definition copies parts of the OSDI specification.  Defendants also used a shell game to essential launder the IP.  The original product was called LightRail, funded by VC Acronym, renamed Shadow, divested and renamed Bluelink, then acquired by Civitech.  
+
+Bluelink/Lightrail functions as a universal adapter.  Universal adapters are not a viable business when interoperability is standardized.  In the market for laptops, which is converging on USBC, universal adapters are decreasing in value as they are not needed.   Defendants have essentially coerced this market away from an external network effect like USBC back to proprietary connectors.  That's good for VCs and wealthy organizations which can pay to fund duplicative work, which creates an artificial inefficiency. That artificial inefficiency is an economy of scale that they can control, even though it increases customer costs.  
+
+<img width="960" alt="bl_plugs_detail" src="https://github.com/user-attachments/assets/a40f0977-602a-4369-a100-f7ef40164d35">
+
+
+In other markets this would just be anti-competitive behavior, but since this market constitutes essential resources for candidates who run for election, it gives Defendants gatekeeper powers over what you need to run for election.
 
 Reviewing their documentation shows copying of OSDI Person.  Though it is obfuscated, their API spec is OSDI person signup helper.
 
