@@ -1,8 +1,7 @@
 GitHub Wire Fraud is a set of tactics that people use to misrepresent the apparent authorship, labor and activity when viewed through GitHub blame and insights.
 
 ## Intro
-
-I created and led this project after the 2012 election, which functioned as an Standards Development Organization (SDO), based on common practices at other SDOs like IETF, DMTF, W3C, ISO, etc.  The project functioned as a democracy through 2019, with over 300 committee meetings taking place.
+This is a note from Josh Cohen, the creator of OSDI. I created and led this project after the 2012 election, which functioned as an Standards Development Organization (SDO), based on common practices at other SDOs like IETF, DMTF, W3C, ISO, etc.  The project functioned as a democracy through 2019, with over 300 committee meetings taking place.
 
 ![image](https://github.com/user-attachments/assets/0b615f1c-05e4-4eef-8269-80e75e6cde4a)
 
