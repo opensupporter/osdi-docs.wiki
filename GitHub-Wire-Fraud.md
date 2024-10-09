@@ -98,6 +98,8 @@ https://github.com/opensupporter/osdi-docs/pull/324/commits
 
 You may now be asking yourself, what made the specification valuable enough to put in the effort to engage in this behavior?
 
+### OSDI SDO External Network Effect in LeftPolitics
+
 In early 2012, I started evangelizing the idea of an SDO project to define a standard API for all to use.   The common wisdom at the time was that OSDI would fail quickly as previous efforts had. One conversation was with Matt Debergalis, ActBlue founder:
 
 https://joshco-public.s3.amazonaws.com/d565_i.pdf
