@@ -255,6 +255,12 @@ The Internet Archive doesn't preserve the rendering of Markup, so it is text bas
 
 <img width="960" alt="bl_postal_addresses" src="https://github.com/user-attachments/assets/4079e670-46c6-4e5a-a8c5-9f414d485893">
 
+### On the Wire
+
+The similarities to OSDI can be seen in the JSON representations sent back and forth over the wire.
+
+<img width="960" alt="bl_get_people" src="https://github.com/user-attachments/assets/a57d104b-4bb0-4b0b-aa47-b17cb5abcfad">
+
 
 
 
