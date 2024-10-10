@@ -153,8 +153,8 @@ I was able to reverse the damage and got the project back on track, with an impl
 ![image](https://github.com/user-attachments/assets/20217848-00c2-4de0-a800-e77d01e0d369)
 
 
-
 ### Tipping Point
+
 In September 2015, NGPVAN, the dominant player released their OSDI implementation.
 
 https://web.archive.org/web/20150912235526/http://developers.ngpvan.com:80/osdi
@@ -164,6 +164,8 @@ https://web.archive.org/web/20150912235526/http://developers.ngpvan.com:80/osdi
 The effect of this was that an application vendor could write an OSDI connector, and gain a 2x ROI for interoperability with the dominant player, which was a requirement, as well as a fledgling new startup, Action Network, that was starting from zero.
 
 By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
+
+### Platform 3: PDI
 
 In summer 2017, PDI (which had been dominant in California) released a new national platform, intended to join and implement OSDI.  Had PDI been proceeded, application developers would have had a 3x ROI.  PDI would have had a vote equal to Action Network's and the window for Action Network to gain dominant control would have closed. (PDI was locked out as a result of Defendants' racketeering)
 
