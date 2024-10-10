@@ -155,8 +155,17 @@ I was able to reverse the damage and got the project back on track, with an impl
 
 
 ### Tipping Point
+In September 2015, NGPVAN, the dominant player released their OSDI implementation.
+
+https://web.archive.org/web/20150912235526/http://developers.ngpvan.com:80/osdi
+
+![image](https://github.com/user-attachments/assets/0d315ba7-2944-4f82-963b-6b7b610ae45d)
+
+The effect of this was that an application vendor could write an OSDI connector, and gain a 2x ROI for interoperability with the dominant player, which was a requirement, as well as a fledgling new startup, Action Network, that was starting from zero.
 
 By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
+
+In summer 2017, PDI (which had been dominant in California) released a new national platform, intended to join and implement OSDI.  Had PDI been proceeded, application developers would have had a 3x ROI.  PDI would have had a vote equal to Action Network's and the window for Action Network to gain dominant control would have closed. (PDI was locked out as a result of Defendants' racketeering)
 
 In digital platform markets, which this market is, an app stores model (vs the WWW) results in concentration.  Like the mobile space, there will likely be a few dominant app stores and new app stores will be unlikely to gain a critical mass.
 
