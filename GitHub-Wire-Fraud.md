@@ -1,6 +1,7 @@
 GitHub Wire Fraud is a set of tactics that people use to misrepresent the apparent authorship, labor and activity when viewed through GitHub blame and insights.
 
 ## Intro
+
 This is a note from Josh Cohen, the creator of OSDI. I created and led this project after the 2012 election, which functioned as an Standards Development Organization (SDO), based on common practices at other SDOs like IETF, DMTF, W3C, ISO, etc.  The project functioned as a democracy through 2019, with over 300 committee meetings taking place.
 
 ![image](https://github.com/user-attachments/assets/0b615f1c-05e4-4eef-8269-80e75e6cde4a)
@@ -103,9 +104,13 @@ In early 2012, I started evangelizing the idea of an SDO project to define a sta
 
 https://joshco-public.s3.amazonaws.com/d565_i.pdf
 
+#### Gross Exploitation
+
 Up until that point (2012), I hadn't sold any of the stock I earned at Microsoft or withdrawn from my savings.  However, I felt that creating a level playing field in this market would help LGBT campaigns and candidates by increasing choice, making it easier for any app to be used with any platform.  So I decided to start liquidating shares and savings to fund my time doing the OSDI work.  During the first year it was mostly full-time, traveling around the country, giving talks evangelizing the benefits of a standard, convincing people that it was worth trying again.  Full time employment wasn't compatible with those time commitments.  I also started building a sole-proprietorship offering tools, which was only viable in a standards based ecosystem.  Having to implement and track N proprietary APIs would cut into feature work time-wise as a sole-proprietor. I was using my savings to fund that too.  Ultimately, Defendants spend over 7 years defrauding me out of savings, using me as free labor, and enriching themselves with the proceeds.  Anyway...
 
 I created the project, recruited and led the team, chaired the meetings until Defendants' racketeering conspiracy to gain control of it succeeded in mid 2018. Throughout the entire length of the project, I contributed the bulk of the labor and authorship.  Defendants were fraudulently inducing my labor, which I was generously funding from my savings.
+
+#### Beginning
 
 Its initial governance policy was adopted in August 2013, which stipulated that derivative works of the specification, memberships, leadership positions and other decisions were made democratically, by majority vote.
 
@@ -114,7 +119,6 @@ The policy was adopted in August 2013:
 https://groups.google.com/g/osdi-dev/c/pxHKkOGPNlc/m/PWYWbJOgwj8J
 
 https://joshco-public.s3.amazonaws.com/D483.pdf
-
 
 Motions and other committee business are saved on the committee Google Groups.
 
