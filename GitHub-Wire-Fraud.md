@@ -169,12 +169,25 @@ The effect of this was that an application vendor could write an OSDI connector,
 
 By 2017, the set of applications that were compliant with the OSDI specification was the largest REST based application ecosystem in the market for Digital Microtargeting Platforms.  The platforms and applications are essential tools needed by people who run for elections and ballot initiatives.
 
-### Platform 3: PDI
+#### Platform 3: PDI
 
 In summer 2017, PDI (which had been dominant in California) released a new national platform, intended to join and implement OSDI.  Had PDI been proceeded, application developers would have had a 3x ROI.  PDI would have had a vote equal to Action Network's and the window for Action Network to gain dominant control would have closed. (PDI was locked out as a result of Defendants' racketeering)
 
+PDI Launch https://joshco-public.s3.amazonaws.com/d385_i.pdf
+
+PDI Plans to Implement https://joshco-public.s3.amazonaws.com/d318_i.pdf
+
 In digital platform markets, which this market is, an app stores model (vs the WWW) results in concentration.  Like the mobile space, there will likely be a few dominant app stores and new app stores will be unlikely to gain a critical mass.
 
+#### DNC Marketplace
+
+In July 2017 Raffi Krikorian, newly hired DNC CTO reached out to me, and through February 2018 we negotiated a plan to reduce support costs in DNC's marketplace of products and increase customer choice by making OSDI compliance a preferred criteria for participation. This reduces the anticompetitive effects of vertical agreements with product vendors, and helps democratize access to political technology resources.
+
+https://joshco-public.s3.amazonaws.com/d318_i.pdf
+
+Plaintiff reviewed the proposal with OSDI committee members, and it was approved by vote for sending to the DNC on February 1st, 2018.
+
+https://groups.google.com/g/osdi-governance/c/ccgQnH0eVEA/m/U4vMNHbRBwAJ
 ### Reid Hoffman Enters the Market
 
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
