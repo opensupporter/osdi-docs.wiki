@@ -181,13 +181,16 @@ In digital platform markets, which this market is, an app stores model (vs the W
 
 #### DNC Marketplace
 
-In July 2017 Raffi Krikorian, newly hired DNC CTO reached out to me, and through February 2018 we negotiated a plan to reduce support costs in DNC's marketplace of products and increase customer choice by making OSDI compliance a preferred criteria for participation. This reduces the anticompetitive effects of vertical agreements with product vendors, and helps democratize access to political technology resources.
+In July 2017 Raffi Krikorian, newly hired DNC CTO reached out to me, and through February 2018 we negotiated a plan to reduce support costs in DNC's marketplace of products and increase customer choice by making OSDI compliance a preferred criteria for participation in its marketplace aka "backpack". This reduces the anticompetitive effects of vertical agreements with product vendors, and helps democratize access to political technology resources.
 
 https://joshco-public.s3.amazonaws.com/d318_i.pdf
 
 Plaintiff reviewed the proposal with OSDI committee members, and it was approved by vote for sending to the DNC on February 1st, 2018.
 
 https://groups.google.com/g/osdi-governance/c/ccgQnH0eVEA/m/U4vMNHbRBwAJ
+
+Had these discussions followed through to their conclusion, other platforms and applications would have gained equal benefit and Action Network would not have been able to use those benefits for its proprietary advantage.   Voting me out by motion and majority vote would not have prevented this.  This is another reason why Defendants needed to resort to extortion.
+
 ### Reid Hoffman Enters the Market
 
 In 2017, Reid Hoffman entered the market.  His political director, Dimitri Mehlhorn disbursed Hoffman's money.   In August 2017 Mehlhorn pitched me to fund OSDI but use it as a proprietary asset by what would become VC Higher Ground Labs.  I refused because I was only interested building a level playing field.
@@ -200,9 +203,11 @@ I refused because I wasn't using retirement savings to build anyone's proprietar
 
 https://joshco-public.s3.amazonaws.com/D676_i.pdf
 
-Others in the space saw OSDI as the default API
+Others in the space saw OSDI as the default API choice.
 
 https://joshco-public.s3.amazonaws.com/D1873_i.pdf
+
+Removing me my motion and majority vote would not have allowed the VCs to use the ecosystem to bootstrap their portfolio companies.  This is another reason why Defendants had to resort to extortion and Abuse of Process. (provoking a false-flag lawsuit)
 
 ### Extortion
 
