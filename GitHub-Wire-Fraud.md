@@ -223,6 +223,8 @@ Defendants' engaged in reckless endangerment in plain sight.
 
 I chose to endure the extortion, and in summer 2017, the window for Action Network to gain dominant control of the ecosystem was about to close.  Defendants conspired to provoke a false-flag lawsuit that they could misrepresent.  Action Network and others used that as a pretext to gain control of OSDI and try to coerce me to resign.  I insisted that Action Network keep its agreement to democracy as a governance structure.  If they wanted me out, they could make a motion and secure majority vote, which they had the power to do.  Instead they resorted to coercion.
 
+On 5/30/2018, Jason Rosenbaum attempted to coerce me to resign:
+
 https://www.youtube.com/watch?v=iy9jQYpJ9rY
 
 
