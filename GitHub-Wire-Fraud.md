@@ -229,7 +229,7 @@ https://youtu.be/iy9jQYpJ9rY?si=gU9kSOu6v5pGlrfs&t=1905
 
 The scheme also allowed defendants to try to coerce other OSDI members to vote me out or face retaliation for not supporting women.
 
-https://joshco-public.s3.amazonaws.com/D4_i.pdf
+https://joshco-public.s3.amazonaws.com/D4_i.png
 
 ### Weaponized Disinformation Tactics
 
