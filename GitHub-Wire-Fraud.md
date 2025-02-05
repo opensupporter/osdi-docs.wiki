@@ -14,7 +14,7 @@ In simple terms, Defendants were were exploiting my labor, proficiency, and reti
 
 The intellectual property in OSDI specification is at the core of my complaint in federal court against Action Squared, Action Network, AFL-CIO, DNC, MoveOn.org, Civitech and Nathan Woodhull.  The claims include racketeering, copyright infringement, and violation of section 1 of the Sherman Antitrust Act.
 
-The complaint can be found at this URL.  https://storage.courtlistener.com/recap/gov.uscourts.nysd.611005/gov.uscourts.nysd.611005.77.1.pdf
+The complaint can be found at this URL. https://storage.courtlistener.com/recap/gov.uscourts.nysd.611005/gov.uscourts.nysd.611005.81.0.pdf
 
 The most important part is the unfair competition section, beginning on paragraph 425, page 52. because Defendants' unlawful conduct in a market that constitutes essential resources for candidates running for election makes primary elections less fair, since Defendants used the proceeds of their racketeering to create gatekeeper powers.
 
